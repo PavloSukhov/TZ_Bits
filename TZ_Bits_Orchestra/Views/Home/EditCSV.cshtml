@@ -1,0 +1,29 @@
+﻿@{
+    ViewBag.Title = "EditCSV";
+}
+
+@model TZ_Bits_Orchestra.Models.CSV_fields
+
+<h2>Edit CSV</h2>
+
+<form>
+    <label>Id</label>
+    <input class="form" type="number" placeholder="0" asp-for="Id" />
+    <br />
+    <label>Name</label>
+    <input class="form" type="text" placeholder="Name" asp-for="Name" />
+    <br />
+    <label>Date_of_birth</label>
+    <input class="form" type="date" placeholder="dd//mm//yyyy" asp-for="Date_of_birth" />
+    <br />
+    <label>Married</label>
+    <input class="form" type="checkbox" asp-for="Married" />
+    <br />
+    <label>Phone</label>
+    <input class="form" type="text" asp-for="Phone" />
+    <br />
+    <label>Salary</label>
+    <input class="form" type="number" placeholder="0" step="0.01" asp-for="Salary" />
+</form>
+
+<a asp-controller="Home" asp-action="Index" class="btn btn-primary">Save</a>
